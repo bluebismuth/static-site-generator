@@ -1,5 +1,9 @@
 # Contact the Author
 
-Want to talk about Tolkien? Send a raven, or call on `555-0100`.
+[< Back Home](/)
 
-[Back to the home page](/)
+Give me a call anytime to chat about Tolkien!
+
+`555-555-5555`
+
+**"Váya márië."**
